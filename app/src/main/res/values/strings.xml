@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Web2APK</string>
+    <string name="tab_converter">Convert</string>
+    <string name="tab_builds">Downloads</string>
+    <string name="hero_badge">ON-DEVICE • NO USB OR PC</string>
+    <string name="hero_title">HTML &amp; ZIP to APK</string>
+    <string name="hero_subtitle">Package any HTML file or ZIP archive into a signed, ready-to-download APK directly on your phone.</string>
+    <string name="pick_zip_label">Pick ZIP</string>
+    <string name="pick_html_label">Pick HTML</string>
+    <string name="quick_html_label">Write HTML</string>
+    <string name="preview_button">Preview</string>
+    <string name="build_apk_button">Convert &amp; Build APK</string>
+    <string name="download_apk_button">Download to Device</string>
+    <string name="share_apk_button">Share APK</string>
+    <string name="empty_builds_title">No Built APKs Yet</string>
+    <string name="empty_builds_subtitle">Pick a ZIP archive or HTML file in the Convert tab to package and download your first APK.</string>
+</resources>
